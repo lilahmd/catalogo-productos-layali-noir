@@ -1,0 +1,890 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background-color: white;
+  font-family: 'Montserrat', sans-serif;
+  color: #1c1c1c;
+  padding-top: 240px; /* espacio para header fijo */
+}
+
+/* =========================
+   TEXTOS DORADOS
+========================= */
+.gold-text {
+  background: linear-gradient(
+    135deg,
+    #c2a875 0%,
+    #f5e6b8 40%,
+    #e6c87a 70%,
+    #b89b5e 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 600;
+}
+
+/* =========================
+   HEADER
+========================= */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0e0e0e;
+  color: white;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+/* LOGO + NOMBRE */
+.brand {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.brand-main {
+  display: flex;
+  align-items: center;
+  gap: 0px;
+  justify-content: center;
+}
+
+.logo-img {
+  width: 150px;
+  height: auto;
+  margin: 0;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  letter-spacing: 6px;
+  line-height: 1.1;
+}
+
+.brand-name .noir {
+  color: white;
+  margin-left: 8px;
+}
+
+.brand-claim {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #bfbfbf;
+  text-transform: uppercase;
+  margin-top: 8px;
+}
+
+/* =========================
+   MENÚ
+========================= */
+.nav-bar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+
+.menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  font-size: 13px;
+  letter-spacing: 2px;
+  white-space: nowrap;
+}
+
+.menu li {
+  cursor: pointer;
+  position: relative;
+}
+
+.menu > li {
+  position: relative;
+}
+
+
+.menu a {
+  text-decoration: none;
+  color: white;
+}
+
+/* DROPDOWN */
+.dropdown ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  background-color: #ffffff;
+  color: #000;
+  list-style: none;
+  padding: 15px 20px;
+  min-width: 200px;
+
+  z-index: 2000;
+}
+
+.dropdown ul li {
+  padding: 8px 0;
+}
+
+.dropdown ul li a {
+  color: black;
+  display: block;
+  padding: 8px 0;
+}
+.dropdown ul li a:hover {
+  color: #c2a875;
+}
+
+
+.dropdown:hover ul {
+  display: block;
+}
+
+/* =========================
+   DROPDOWN IDIOMA RESPONSIVE
+========================= */
+
+/* En desktop → comportamiento normal */
+.dropdown-lang ul {
+  left: 0;
+  right: auto;
+}
+
+/* En pantallas medianas y pequeñas → abrir hacia la izquierda */
+@media (max-width: 1100px) {
+  .dropdown-lang ul {
+    left: auto;
+    right: 0;
+  }
+}
+
+
+/* ICONOS */
+.header-icons {
+  align-self: flex-end;
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  margin-top: 15px;
+}
+
+
+
+/* =========================
+   FILTROS
+========================= */
+section {
+  background-color: #ffffff;
+  border-radius: 12px;
+  margin: 30px auto;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e5e2dc;
+}
+
+input,
+select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #c2a875;
+  background-color: #fff;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+  height: 90vh;
+  background-image: url("img/INDEX-IMG/JOYAS ETERNAS.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.hero-text {
+  position: relative;
+  max-width: 500px;
+  background: rgba(0, 0, 0, 0.55);
+  padding: 40px;
+  border-radius: 10px;
+  color: white;
+  z-index: 1;
+}
+
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* BOTÓN */
+.btn-gold {
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 12px 30px;
+  border: 1px solid #c2a875;
+  color: #c2a875;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 12px;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background-color: #c2a875;
+  color: #0e0e0e;
+}
+
+/* =========================
+   SECCIONES CATEGORÍA
+========================= */
+.category-ad {
+  border: none;
+  padding: 0;
+  box-shadow: none;
+  background: transparent;
+  display: flex;
+  min-height: 500px;
+  width: 100%;
+  margin: 80px 0;
+}
+
+.category-ad img {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.category-ad .text {
+  width: 50%;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.category-ad h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.category-ad p {
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.category-ad.reverse {
+  flex-direction: row-reverse;
+}
+
+/* =========================
+   SAN VALENTÍN
+========================= */
+.highlight {
+  background-color: #000;
+  color: white;
+}
+
+/* =========================
+   RESPONSIVE BÁSICO
+========================= */
+@media (max-width: 900px) {
+  .brand-name {
+    font-size: 36px;
+  }
+
+  .menu {
+    gap: 15px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-left: 30px;
+    height: 70vh;
+  }
+
+  .category-ad {
+    flex-direction: column;
+  }
+
+  .category-ad img,
+  .category-ad .text {
+    width: 100%;
+  }
+
+  .category-ad .text {
+    text-align: center;
+  }
+}
+
+/*imagen de conocenos*/
+.conocenos-hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.conocenos-hero img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  display: block;
+}
+
+.story {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.story-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+
+.story h2 {
+  margin-bottom: 25px;
+ 
+}
+
+.story p {
+  margin-bottom: 15px;
+  line-height: 1.8;
+}
+
+/* =========================
+   TIENDAS – LAYOUT IZQ / DER
+========================= */
+
+.contact-section {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.store-layout {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.store-info {
+  width: 40%;
+}
+
+.store-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.store-info p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.store-map {
+  width: 60%;
+}
+
+.store-map iframe {
+  width: 100%;
+  height: 260px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Separación elegante entre tiendas */
+.store {
+  padding: 40px 0;
+  border-bottom: 1px solid #e5e2dc;
+}
+
+.store:last-child {
+  border-bottom: none;
+}
+
+@media (max-width: 900px) {
+  .store-layout {
+    flex-direction: column;
+  }
+
+  .store-info,
+  .store-map {
+    width: 100%;
+  }
+
+  .store-map iframe {
+    height: 220px;
+  }
+}
+
+/* =========================
+   CATÁLOGO – CONTENEDOR GENERAL
+========================= */
+.catalogo-container {
+  max-width: 1100px;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* =========================
+   TARJETA DE PRODUCTO
+========================= */
+.product {
+  background-color: #f7f5f2; /* beige elegante */
+  display: flex;
+  gap: 40px;
+  padding: 30px;
+  border-radius: 18px;
+  align-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-4px);
+}
+.product-card {
+  display: flex;
+  background-color: #f7f5f2; /* beige elegante */
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+
+
+/* =========================
+   IMAGEN IZQUIERDA
+========================= */
+.product-img {
+  width: 280px;       /* 👈 tamaño controlado */
+  height: 280px;
+  flex-shrink: 0;     /* que no se deforme */
+  overflow: hidden;
+}
+
+.product-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 👈 recorta bonito, no deforma */
+  display: block;
+}
+
+/* =========================
+   INFO DERECHA
+========================= */
+.product-info {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* TÍTULO */
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+/* TEXTO */
+.product-info p {
+  font-size: 14px;
+  margin-bottom: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* PRECIO */
+.product-info .price {
+  font-size: 18px;
+  color: #c2a875;
+  font-weight: 500;
+}
+/* =========================
+   RESPONSIVE CATÁLOGO (MISMO ORDEN)
+========================= */
+@media (max-width: 768px) {
+  .product-card {
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .product-img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .product-info h3 {
+    font-size: 18px;
+  }
+
+  .product-info .price {
+    font-size: 15px;
+  }
+
+  .product-info p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .product-img {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+.no-results {
+  color: #b00020;
+  font-weight: 500;
+  text-align: center;
+  padding: 30px;
+}
+.error-text {
+  color: #b00020;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   MEJORAS RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  body {
+    padding-top: 320px; /* Más espacio para header en móvil */
+  }
+  
+  .main-header {
+    padding: 15px 20px;
+  }
+  
+  .brand-name {
+    font-size: 32px;
+    letter-spacing: 4px;
+  }
+  
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    font-size: 11px;
+  }
+  
+  section {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+  
+  input, select, .btn-gold {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* =========================
+   ESTADOS DE CARGA Y ERROR
+========================= */
+#loading {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+  color: #c2a875;
+}
+
+#error {
+  text-align: center;
+  padding: 20px;
+  background-color: #ffeaea;
+  border: 1px solid #ffcccc;
+  border-radius: 8px;
+  color: #b00020;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+/* =========================
+   GRID DE PRODUCTOS (ALTERNATIVA)
+========================= */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 20px;
+}
+
+.product-card-grid {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.product-card-grid:hover {
+  transform: translateY(-5px);
+}
+
+.product-card-grid .product-img {
+  width: 100%;
+  height: 200px;
+}
+
+.product-card-grid .product-info {
+  padding: 20px;
+}
+/*********************************************/
+/* =========================
+   ESTILOS ESPECÍFICOS PARA EL BUSCADOR
+========================= */
+
+/* Sección de filtros mejorada */
+.filters-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: flex-end;
+  margin: 40px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f9f7f3 0%, #ffffff 100%);
+  border-radius: 16px;
+  border: 1px solid #e8e2d6;
+  max-width: 1200px;
+}
+
+.filter-group {
+  flex: 1;
+  min-width: 250px;
+}
+
+.filter-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #5a4d3a;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 14px 20px;
+  border: 2px solid #d4c9b8;
+  border-radius: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: #c2a875;
+  box-shadow: 0 0 0 3px rgba(194, 168, 117, 0.2);
+}
+
+#searchInput::placeholder {
+  color: #a89f8f;
+}
+
+#categorySelect {
+  width: 100%;
+  padding: 14px 20px;
+  border: 2px solid #d4c9b8;
+  border-radius: 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  background: white;
+  cursor: pointer;
+}
+
+#searchBtn {
+  padding: 14px 30px;
+  height: fit-content;
+  white-space: nowrap;
+}
+
+/* Estado de búsqueda */
+.searching-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #c2a875;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Resaltado de texto en búsqueda */
+.search-highlight {
+  background-color: rgba(194, 168, 117, 0.3);
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+/* Tags de categoría activos */
+.category-tag.active {
+  background: #c2a875;
+  color: white;
+  font-weight: 600;
+}
+
+/* Mensajes flash */
+.flash-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 15px 25px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+  z-index: 9999;
+  transform: translateX(150%);
+  transition: transform 0.4s ease;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.flash-message.show {
+  transform: translateX(0);
+}
+
+.flash-message.success {
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+}
+
+.flash-message.error {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.flash-message.info {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+/* Sin resultados */
+.no-results {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.no-results-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+
+.no-results h3 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.no-results p {
+  color: #666;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* Contador de resultados */
+.results-counter {
+  text-align: center;
+  padding: 20px;
+  margin: 30px 0;
+  background: #f9f7f3;
+  border-radius: 12px;
+  border: 1px solid #e8e2d6;
+}
+
+.results-counter p {
+  font-size: 16px;
+  color: #5a4d3a;
+}
+
+.results-counter .gold-text {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Responsive para filtros */
+@media (max-width: 768px) {
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+  }
+  
+  .filter-group {
+    min-width: 100%;
+  }
+  
+  #searchBtn {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+
+
+

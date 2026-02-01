@@ -1,0 +1,219 @@
+[
+  {
+    "id": 1,
+    "title": "Anillo Diamante Aurora",
+    "price": 1290,
+    "categories": ["anillos", "alta joyeria"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e"
+  },
+  {
+    "id": 2,
+    "title": "Anillo Oro Blanco Éclat",
+    "price": 980,
+    "categories": ["anillos", "alta joyeria", "edicion limitada"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f"
+  },
+  {
+    "id": 3,
+    "title": "Anillo Zafiro Crown",
+    "price": 1450,
+    "categories": ["anillos"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e"
+  },
+  {
+    "id": 4,
+    "title": "Anillo Perla Royale",
+    "price": 1100,
+    "categories": ["anillos"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f"
+  },
+  {
+    "id": 5,
+    "title": "Anillo Fine Gold",
+    "price": 1020,
+    "categories": ["anillos"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e"
+  },
+
+  {
+    "id": 101,
+    "title": "Anillo Marroquí Piedra Verde",
+    "price": 1450,
+    "categories": ["anillos", "joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/ANILLO MARROQUI PIEDRA VERDE.png"
+  },
+  {
+    "id": 102,
+    "title": "Anillo Piedra Roja",
+    "price": 1320,
+    "categories": ["anillos", "alta joyeria", "joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/ANILLO PIEDRA ROJA.png"
+  },
+  {
+    "id": 103,
+    "title": "Anillo Oro Blanco",
+    "price": 1680,
+    "categories": ["anillos", "edicion limitada"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/ANILLO ORO BLANCO.webp"
+  },
+  {
+    "id": 104,
+    "title": "Anillo Love",
+    "price": 980,
+    "categories": ["anillos", "sanvalentin"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/ANILLO-LOVE.webp"
+  },
+  {
+    "id": 105,
+    "title": "Anillos Amor Portada",
+    "price": 1100,
+    "categories": ["anillos", "sanvalentin"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/ANILLOSAMORPORTADA.png"
+  },
+
+  {
+    "id": 201,
+    "title": "Collar Perla Imperial",
+    "price": 1450,
+    "categories": ["collares"],
+    "gender": "mujer",
+    "image": "https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0"
+  },
+  {
+    "id": 202,
+    "title": "Collar Oro Blanco",
+    "price": 1750,
+    "categories": ["collares", "edicion limitada"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/COLLAR ORO BLANCO.webp"
+  },
+
+  {
+    "id": 301,
+    "title": "Pulsera Oro Dubái",
+    "price": 1650,
+    "categories": ["pulseras", "alta joyeria", "edicion limitada"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PULSERA ORO DUBAI.webp"
+  },
+  {
+    "id": 302,
+    "title": "Pulseras Oro",
+    "price": 1350,
+    "categories": ["pulseras"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PULSERAS ORO.webp"
+  },
+
+  {
+    "id": 401,
+    "title": "Pendientes Oro Blanco",
+    "price": 920,
+    "categories": ["pendientes"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PENDIENTES ORO BLANCO.webp"
+  },
+  {
+    "id": 402,
+    "title": "Pendientes Amor",
+    "price": 740,
+    "categories": ["pendientes", "sanvalentin"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PENDIENTESAMOR.png"
+  },
+
+  {
+    "id": 501,
+    "title": "Conjunto Azul Marroquí",
+    "price": 3200,
+    "categories": ["conjuntos", "joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/CONJUNTO AZUL MARROQUI.jpg"
+  },
+  {
+    "id": 502,
+    "title": "Conjunto Tendencia 2026",
+    "price": 2900,
+    "categories": ["conjuntos", "tendencia"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/CONJUNTO TENDENCIA 2026.jpg"
+  },
+
+  {
+    "id": 601,
+    "title": "Corona Oro Blanco",
+    "price": 4200,
+    "categories": ["alta joyeria", "edicion limitada"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/CORONA ORO BLANCO.png"
+  },
+  {
+    "id": 602,
+    "title": "Pulseras Alta Joyería",
+    "price": 2400,
+    "categories": ["pulseras", "alta joyeria"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PULSERAS ALTA JOYERIA.webp"
+  },
+
+  {
+    "id": 701,
+    "title": "Cinturón Oro Marroquí",
+    "price": 2100,
+    "categories": ["joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/CINTURON ORO MARROQUI.png"
+  },
+   {
+    "id": 703,
+    "title": "Cinturón Oro Marroquí Caftan",
+    "price": 2100,
+    "categories": ["joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/CINTURON ORO MARROQUI 2.png"
+  },
+  {
+    "id": 702,
+    "title": "Pasamano Marroquí",
+    "price": 1900,
+    "categories": ["pulseras", "joyeria marroqui"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/PASAMANO MARROQUI.png"
+  },
+
+  {
+    "id": 801,
+    "title": "Reloj Elegance I",
+    "price": 5200,
+    "categories": ["relojes"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/RELOJ 1.webp"
+  },
+  {
+    "id": 802,
+    "title": "Reloj Elegance II",
+    "price": 5400,
+    "categories": ["relojes"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/RELOJ 2.webp"
+  },
+
+   {
+    "id": 802,
+    "title": "Reloj Elegance III",
+    "price": 5400,
+    "categories": ["relojes"],
+    "gender": "mujer",
+    "image": "img/CATALOGO-IMG/RELOJ 3.webp"
+  }
+]

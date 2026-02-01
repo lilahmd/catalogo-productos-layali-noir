@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <title>Layali Noir · High Jewelry</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="main-header">
+
+  <div class="brand">
+  <div class="brand-main">
+    <img src="img/logo.png" alt="Layali Noir logo" class="logo-img">
+
+    <h1 class="brand-name gold-text">
+      LAYALI <span class="noir">NOIR</span>
+    </h1>
+  </div>
+
+  <p class="brand-claim">High Jewelry · Luxury Evenings</p>
+</div>
+
+  <nav class="nav-bar">
+    <ul class="menu">
+      <li class="dropdown">
+        <a href="index.html">HOME</a>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="conocenos.html">Conócenos</a></li>
+          <li><a href="conocenos.html#contacto">Contáctanos</a></li>
+          <li><a href="conocenos.html#tiendas">Nuestras tiendas</a></li>
+        </ul>
+      </li>
+
+      <li class="dropdown">
+  <a href="catalogo.html">JOYAS</a>
+  <ul>
+    <li><a href="catalogo.html#anillos">Anillos</a></li>
+    <li><a href="catalogo.html#pulseras">Pulseras</a></li>
+    <li><a href="catalogo.html#collares">Collares</a></li>
+    <li><a href="catalogo.html#pendientes">Pendientes</a></li>
+    <li><a href="catalogo.html#relojes">Relojes</a></li>
+    <li><a href="catalogo.html#conjuntos">Conjuntos</a></li>
+  </ul>
+</li>
+
+      <li class="dropdown">
+        <a href="catalogo.html#alta joyeria">LUXURY ICONS</a>
+        <ul>
+          <li><a href="catalogo.html#alta joyeria">Alta Joyería</a></li>
+          <li><a href="catalogo.html#edicion limitada">Piezas Exclusivas</a></li>
+          <li><a href="catalogo.html#edicion limitada">Ediciones Limitadas</a></li>
+
+        </ul>
+      </li>
+
+      <li class="dropdown">
+        <a href="catalogo.html#joyeria marroqui">JEWELLERY MOROCCAN</a>
+        <ul>
+          <li><a href="catalogo.html#joyeria marroqui">Oro Tradicional</a></li>
+          <li><a href="catalogo.html#joyeria marroqui">Joyas Artesanales</a></li>
+          <li><a href="catalogo.html#joyeria marroqui">Conjuntos Marroquíes</a></li>
+        </ul>
+      </li>
+
+      <li><a href="catalogo.html#tendencia">SPRING 2026</a></li>
+      <li><a href="catalogo.html#sanvalentin">SAN VALENTÍN</a></li>
+
+      
+      <li class="dropdown dropdown-lang">
+  ES
+  <ul>
+    <li><a href="#">ES - Español</a></li>
+    <li><a href="#">EN - English</a></li>
+    <li><a href="#">FR - Français</a></li>
+    <li><a href="#">AR - العربية</a></li>
+  </ul>
+</li>
+
+    </ul>
+  </nav>
+
+  <div class="header-icons">
+    <span title="Iniciar sesión">👤</span>
+    <span title="Buscar">🔍</span>
+    <span title="Favoritos">❤️</span>
+    <span title="Carrito">🛍️</span>
+  </div>
+
+</header>
+
+<section>
+  <label for="searchInput">Busque su joya</label>
+  <input type="search" id="searchInput" placeholder="Anillos, collares...">
+
+  <label for="categorySelect">Categoria</label>
+ 
+  <select id="categorySelect">
+  <option value="all">Todas</option>
+  <option value="collares">Collares</option>
+  <option value="pulseras">Pulseras</option>
+  <option value="pendientes">Pendientes</option>
+  <option value="relojes">Relojes</option>
+  <option value="joyeria marroqui">Joyería marroquí</option>
+  <option value="alta joyeria">Alta joyería</option>
+  <option value="sanvalentin">San Valentín</option>
+</select>
+<button id="searchBtn" class="btn-gold">Buscar</button>
+<p id="loading" class="hidden">Cargando joyas...</p>
+<p id="error" class="hidden">Error al cargar productos</p>
+<div id="productsContainer" class="hidden"></div>
+
+
+</section>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2 class="gold-text">Joyas creadas para lo eterno</h2>
+    <p>Alta joyería nacida en la noche, forjada para brillar siempre.</p>
+    <a href="catalogo.html" class="btn-gold">Descubrir colección</a>
+  </div>
+</section>
+
+<!-- MINI ANUNCIOS POR CATEGORÍA -->
+<section class="category-ad">
+  <img src="img/INDEX-IMG/ANILLO ORO BLANCO.webp" alt="Anillos Layali Noir">
+  <div class="text">
+    <h3>Anillos de Alta Joyería</h3>
+    <p>Piezas que sellan promesas eternas.</p>
+  </div>
+</section>
+
+<section class="category-ad reverse">
+   <img src="img/INDEX-IMG/COLLAR ICONICO.webp" alt="Collar Layali Noir">
+  <div class="text">
+    <h3>Collares Icónicos</h3>
+    <p>Diseñados para iluminar cada noche.</p>
+  </div>
+</section>
+
+<!-- SAN VALENTÍN -->
+<section class="highlight category-ad">
+  <img src="img/INDEX-IMG/ANUNCIO-SAN-VALENTIN.PNG" alt="san valentin Layali Noir">
+  <div class="text">
+  <h2 class="gold-text">San Valentín</h2>
+  <p>Joyas creadas para celebrar el amor.</p>
+  <a href="catalogo.html#sanvalentin" class="btn-gold">Ver colección</a>
+  </div>
+</section>
+<script src="script.js"></script>
+
+</body>
+</html>
